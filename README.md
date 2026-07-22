@@ -43,8 +43,18 @@ I'm **Bin4xin**, a security researcher who builds, breaks, and documents things.
 </td>
 <td align="center" width="40%">
 
-<!-- GitHub Stats with Macintosh palette -->
-<img src="https://github-readme-stats.vercel.app/api?username=Bin4xin&show_icons=true&theme=transparent&hide_border=true&bg_color=F5F0E6&title_color=F01878&text_color=333333&icon_color=3366CC&ring_color=FFCC66" width="380" />
+<!-- Profile badges -->
+<a href="https://github.com/Bin4xin">
+<img src="https://komarev.com/ghpvc/?username=Bin4xin&color=663399&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views"/>
+</a>
+<br><br>
+
+<!-- Stats via shields.io (static, no Vercel dependency) -->
+<img src="https://img.shields.io/github/followers/Bin4xin?style=flat&logo=github&color=F01878&labelColor=F5F0E6" alt="followers"/>
+&nbsp;
+<img src="https://img.shields.io/github/stars/Bin4xin?style=flat&logo=github&color=FFCC66&labelColor=F5F0E6" alt="stars"/>
+<br>
+<img src="https://img.shields.io/badge/Languages-Python%20%7C%20Go%20%7C%20C-3366CC?style=flat&labelColor=F5F0E6" alt="languages"/>
 
 </td>
 </tr>
@@ -63,12 +73,6 @@ I'm **Bin4xin**, a security researcher who builds, breaks, and documents things.
 <br>
 
 ![sentrylab build badge](https://github.com/Bin4xin/bin4xin.github.io/workflows/sentrylab%20build%20sync%20and%20reload./badge.svg)
-
-<br>
-<br>
-
-<!-- Snake animation -->
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="60%" />
 
 <br>
 <br>
