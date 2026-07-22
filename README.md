@@ -54,7 +54,7 @@ I'm **Bin4xin**, a security researcher who builds, breaks, and documents things.
 &nbsp;
 <img src="https://img.shields.io/github/stars/Bin4xin?style=flat&logo=github&color=FFCC66&labelColor=F5F0E6" alt="stars"/>
 <br>
-<img src="https://img.shields.io/badge/Languages-Python%20%7C%20Go%20%7C%20C-3366CC?style=flat&labelColor=F5F0E6" alt="languages"/>
+<img src="https://img.shields.io/badge/Languages-Java%20%7C%20Python%20%7C%20Go%20%7C%20C%20%7C%20TypeScript%20%7C%20Ruby%20%7C%20Shell%20%7C%20Csharp%20%7C%20PHP-3366CC?style=flat&labelColor=F5F0E6" alt="languages"/>
 
 </td>
 </tr>
