@@ -1,3 +1,5 @@
+[English](./README-en.md) | **中文**
+
 <div align="center">
 
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
@@ -8,9 +10,6 @@
 
 I build, break, and document things.
 I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `GitHub Actions`.
-
-> [!TIP]
-> *If these repos help you directly or indirectly, a ⭐ and follow would mean a lot.*
 
 <kbd>Currently</kbd> Learning · Running · Building. Always.
 
@@ -25,6 +24,9 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 <img src="https://img.shields.io/github/stars/Bin4xin?style=flat-square&logo=github&color=D4A843&labelColor=F5F0E6" alt="stars"/>
 
 </div>
+
+> [!TIP]
+> *If these repos help you directly or indirectly, a ⭐ and follow would mean a lot.*
 
 ---
 
@@ -41,10 +43,10 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 <a href="https://bin4xin.github.io/"><sub>bin4xin.github.io</sub></a>
 </td>
 <td align="center" width="25%">
-<a href="https://bin4xin.github.io/about">
+<a href="https://bin4xin.github.io/about/">
 <img src="https://img.shields.io/badge/Research-D4A843?style=for-the-badge&logo=bookstack&logoColor=white" alt="Research"/>
 </a><br>
-<a href="https://bin4xin.github.io/about"><sub>My Work</sub></a>
+<a href="https://bin4xin.github.io/about/"><sub>My Work</sub></a>
 </td>
 <td align="center" width="25%">
 <a href="https://github.com/Bin4xin/bin4xin.github.io/wiki">
@@ -53,13 +55,38 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 <a href="https://github.com/Bin4xin/bin4xin.github.io/wiki"><sub>Knowledge Base</sub></a>
 </td>
 <td align="center" width="25%">
-<a href="https://github.com/Bin4xin/bin4xin.github.io/blob/main/_includes/CHANGELOG.md">
+<a href="https://bin4xin.github.io/changelog/">
 <img src="https://img.shields.io/badge/Changelog-C26A7B?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Changelog"/>
 </a><br>
-<a href="https://bin4xin.github.io/changelog"><sub>History</sub></a>
+<a href="https://bin4xin.github.io/changelog/"><sub>History</sub></a>
 </td>
 </tr>
 </table>
+
+---
+
+<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+
+## 🧭 About
+
+```text
+  ┌────────────────────────────────────────────────┐
+  │  Sentinel Security Lab · 哨兵安全实验室        │
+  │  Focus    Java Deserialization · Web Pentest   │
+  │            AI-CLI · Mini Program · Binary      │
+  │  Method   Read → Break → Verify → Document     │
+  │  Stack    Java · Python · Go · TypeScript      │
+  │  Home     sentrylab · ingeek security          │
+  └────────────────────────────────────────────────┘
+```
+
+- 🔬 **Research** — 代码审计、漏洞复现与利用链分析，偏向 Java 生态反序列化与 AI-CLI 方向。
+- 🛠 **Build** — 用 `Jekyll` + `GitHub Actions` 搭建 sentrylab 知识库，自动化构建与同步。
+- 📝 **Write** — 记录 PoC、Walkthrough 与排查过程，让踩过的坑不再复现。
+
+> [!NOTE]
+> 实验室主站在 `bin4xin.github.io`，源码与文档在 `Bin4xin/bin4xin.github.io`。
+> 遇到问题欢迎提 [Issue](https://github.com/Bin4xin/bin4xin.github.io/issues) 或直接邮件联系。
 
 ---
 
@@ -70,28 +97,28 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 <!-- Languages -->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,py,go,c,cpp,ts,rb,cs,php&theme=light&perline=9" />
+    <img src="https://skillicons.dev/icons?i=java,py,go,shell,ts,js,html,css,php,cs,ps1&theme=light&perline=11" />
   </a>
 </p>
 
 <!-- Frameworks & Libraries -->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=spring,django,flask,laravel,express,nestjs,react,vue,nodejs&theme=light&perline=5" />
+    <img src="https://skillicons.dev/icons?i=spring,django,flask,express,nestjs,react,vue,nodejs&theme=light&perline=8" />
   </a>
 </p>
 
 <!-- Tools & Platforms -->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,bash,vim,vscode,idea&theme=light&perline=5" />
+    <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,bash,vim,vscode,idea&theme=light&perline=9" />
   </a>
 </p>
 
 <!-- Infrastructure & DB -->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=gcp,cloudflare,nginx,postgres,mysql,mongodb,redis,firebase&theme=light&perline=5" />
+    <img src="https://skillicons.dev/icons?i=gcp,cloudflare,nginx,postgres,mysql,mongodb,redis,firebase&theme=light&perline=8" />
   </a>
 </p>
 
@@ -107,7 +134,7 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 
 ### <a href="https://github.com/sentryCyberSec">sentryCyberSec</a>
 
-<kbd>ORG</kbd> Collaborative security research hub.
+<kbd>LAB</kbd> 哨兵安全实验室 —— 协作式安全研究中枢。
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,py,go&theme=light" />
@@ -118,75 +145,85 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 </td>
 <td width="50%">
 
-### <a href="https://github.com/Bin4xin/sweet-ysoserial">sweet-ysoserial</a>
-
-<kbd>TOOL</kbd> Java deserialization exploit toolkit & payload builder.
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,bash&theme=light" />
-</p>
-
-[![Repo](https://img.shields.io/badge/→_Repository-663399?style=flat-square&logo=github&logoColor=white)](https://github.com/Bin4xin/sweet-ysoserial)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### <a href="https://bin4xin.github.io/sentinel-sec-lab">sentinel-sec-lab</a>
-
-<kbd>LAB</kbd> Security simulation environment & practice lab.
-
-<p>
-  <img src="https://skillicons.dev/icons?i=githubactions,py,react&theme=light" />
-</p>
-
-[![Site](https://img.shields.io/badge/→_Live_Site-D4A843?style=flat-square&logo=ghost&logoColor=white)](https://bin4xin.github.io/sentinel-sec-lab)
-
-</td>
-<td width="50%">
-
 ### <a href="https://github.com/Bin4xin/bigger-than-bigger">bigger-than-bigger</a>
 
-<kbd>RESEARCH</kbd> Security notes, PoCs, and vulnerability analysis.
+<kbd>RESEARCH</kbd> 利用链清单与漏洞研究笔记。
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,java,bash&theme=light" />
+  <img src="https://skillicons.dev/icons?i=py,java,shell&theme=light" />
 </p>
 
-[![Repo](https://img.shields.io/badge/→_Repository-C26A7B?style=flat-square&logo=github&logoColor=white)](https://github.com/Bin4xin/bigger-than-bigger)
+[![Repo](https://img.shields.io/badge/→_Repository-663399?style=flat-square&logo=github&logoColor=white)](https://github.com/Bin4xin/bigger-than-bigger)
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### <a href="https://github.com/Bin4xin/bigger-than-bigger/blob/master/CoVV">CoVV</a>
+### <a href="https://github.com/Bin4xin/sweet-ysoserial">sweet-ysoserial</a>
 
-<kbd>TARGETED</kbd> Targeted exploitation tool for specific attack scenarios.
+<kbd>TOOL</kbd> Java 反序列化 Gadget 构造与 Payload 生成器。
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,bash,docker&theme=light" />
+</p>
+
+[![Repo](https://img.shields.io/badge/→_Repository-D4A843?style=flat-square&logo=github&logoColor=white)](https://github.com/Bin4xin/sweet-ysoserial)
+
+</td>
+<td width="50%">
+
+### <a href="https://github.com/Bin4xin/bigger-than-bigger/tree/master/CoVV">CoVV</a>
+
+<kbd>TARGETED</kbd> 特定业务场景下的定向漏洞利用工具。
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,c&theme=light" />
 </p>
 
-[![Repo](https://img.shields.io/badge/→_Code-A3B88C?style=flat-square&logo=github&logoColor=white)](https://github.com/Bin4xin/bigger-than-bigger/blob/master/CoVV)
+[![Repo](https://img.shields.io/badge/→_Code-C26A7B?style=flat-square&logo=github&logoColor=white)](https://github.com/Bin4xin/bigger-than-bigger/tree/master/CoVV)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### <a href="https://bin4xin.github.io/sentinel-sec-lab/">sentinel-sec-lab</a>
+
+<kbd>LAB</kbd> 安全模拟环境与靶场实践平台。
+
+<p>
+  <img src="https://skillicons.dev/icons?i=githubactions,py,react&theme=light" />
+</p>
+
+[![Site](https://img.shields.io/badge/→_Live_Site-2C5F40?style=flat-square&logo=ghost&logoColor=white)](https://bin4xin.github.io/sentinel-sec-lab/)
 
 </td>
 <td width="50%">
 
 ### <a href="https://github.com/Bin4xin/bin4xin.github.io">sentrylab</a>
 
-<kbd>BLOG</kbd> Personal knowledge base — Jekyll + GitHub Actions.
+<kbd>BLOG</kbd> 个人知识库 —— Jekyll + GitHub Actions 驱动。
 
 <p>
   <img src="https://skillicons.dev/icons?i=ruby,githubactions,md&theme=light" />
 </p>
 
-[![Site](https://img.shields.io/badge/→_Blog-2C5F40?style=flat-square&logo=ghost&logoColor=white)](https://bin4xin.github.io/)
+[![Site](https://img.shields.io/badge/→_Blog-663399?style=flat-square&logo=ghost&logoColor=white)](https://bin4xin.github.io/)
 
 </td>
 </tr>
 </table>
+
+### 更多项目
+
+| Repository | Description | Language |
+|---|---|---|
+| [Awesome-APKScan-PKID](https://github.com/Bin4xin/Awesome-APKScan-PKID) | APK 扫描与 PKID 提取 | `Java` |
+| [FortifyRules-Scripts](https://github.com/Bin4xin/FortifyRules-Scripts) | Fortify XML 规则转换脚本 | `Python` |
+| [Industrial-Control-Wiki-Record](https://github.com/Bin4xin/Industrial-Control-Wiki-Record) | 工控安全理论基础沉淀 | — |
+| [B4xinSynchronize](https://github.com/Bin4xin/B4xinSynchronize) | 自研同步与自动化脚本 | `Shell` |
+| [orc-php-captcha](https://github.com/Bin4xin/orc-php-captcha) | PHP 验证码识别 | `PHP` |
 
 ---
 
@@ -205,11 +242,11 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 <tbody>
 <tr>
 <td><a href="https://github.com/Bin4xin/bin4xin.github.io/wiki">📖 Wiki</a></td>
-<td><sub>详细内容移步 Wiki — 完整的知识库和指南</sub></td>
+<td><sub>详细内容移步 Wiki — Git 操作、Jekyll 构建与 Actions 完整指南</sub></td>
 <td><kbd>知识库</kbd></td>
 </tr>
 <tr>
-<td><a href="https://bin4xin.github.io/changelog">📋 Changelog</a></td>
+<td><a href="https://bin4xin.github.io/changelog/">📋 Changelog</a></td>
 <td><sub>构建历程历史记录 — 每一次更新、修复和特性</sub></td>
 <td><kbd>历史</kbd></td>
 </tr>
@@ -230,11 +267,21 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 <div align="center">
 
 <a href="https://github.com/Bin4xin">
-<img src="https://github-readme-stats.vercel.app/api?username=Bin4xin&show_icons=true&theme=default&hide_border=true&bg_color=F5F0E6&title_color=2C5F40&text_color=2D2B28&icon_color=663399&ring_color=C26A7B&include_all_commits=true&count_private=true" width="48%" alt="stats"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Bin4xin&show_icons=true&hide_border=true&bg_color=F5F0E6&title_color=2C5F40&text_color=2D2B28&icon_color=663399&ring_color=C26A7B&include_all_commits=true&custom_title=Bin4xin%27s+Stats" width="49%" alt="stats"/>
 </a>
 &nbsp;
 <a href="https://github.com/Bin4xin">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bin4xin&layout=compact&hide_border=true&bg_color=F5F0E6&title_color=2C5F40&text_color=2D2B28&langs_count=8" width="40%" alt="langs"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bin4xin&layout=compact&hide_border=true&bg_color=F5F0E6&title_color=2C5F40&text_color=2D2B28&langs_count=8&custom_title=Language+Profile" width="41%" alt="langs"/>
+</a>
+
+<br><br>
+
+<a href="https://github.com/Bin4xin">
+  <img src="https://streak-stats.demolab.com/?user=Bin4xin&hide_border=true&background=F5F0E6&border=F5F0E6&stroke=F5F0E6&ring=C26A7B&fire=D4A843&currStreakNum=2C5F40&sideNums=2D2B28&currStreakLabel=2D2B28&sideLabels=2D2B28&dates=2D2B28&excludeDaysLabel=2D2B28" width="49%" alt="streak"/>
+</a>
+&nbsp;
+<a href="https://github.com/Bin4xin/bigger-than-bigger">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Bin4xin&repo=bigger-than-bigger&theme=default&hide_border=true&bg_color=F5F0E6&title_color=2C5F40&text_color=2D2B28&icon_color=663399" width="49%" alt="pinned repo"/>
 </a>
 
 </div>
