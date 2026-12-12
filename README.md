@@ -16,12 +16,12 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 <br>
 
 <a href="https://github.com/Bin4xin">
-  <img src="https://komarev.com/ghpvc/?username=Bin4xin&color=2C5F40&style=flat-square&label=PROFILE+VIEWS" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=Bin4xin&color=2C5F40&style=flat&label=PROFILE+VIEWS" alt="profile views"/>
 </a>
 &nbsp;
-<img src="https://img.shields.io/github/followers/Bin4xin?style=flat-square&logo=github&color=C26A7B&labelColor=F5F0E6" alt="followers"/>
+<img src="https://img.shields.io/github/followers/Bin4xin?style=flat&logo=github&color=C26A7B&labelColor=F5F0E6" alt="followers"/>
 &nbsp;
-<img src="https://img.shields.io/github/stars/Bin4xin?style=flat-square&logo=github&color=D4A843&labelColor=F5F0E6" alt="stars"/>
+<img src="https://img.shields.io/github/stars/Bin4xin?style=flat&logo=github&color=D4A843&labelColor=F5F0E6" alt="stars"/>
 
 </div>
 
@@ -38,25 +38,25 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 <tr>
 <td align="center" width="25%">
 <a href="https://bin4xin.github.io/">
-<img src="https://img.shields.io/badge/Blog-2C5F40?style=for-the-badge&logo=ghost&logoColor=white" alt="Blog"/>
+<img src="https://img.shields.io/badge/Blog-2C5F40?style=flat&logo=ghost&logoColor=white" alt="Blog"/>
 </a><br>
 <a href="https://bin4xin.github.io/"><sub>bin4xin.github.io</sub></a>
 </td>
 <td align="center" width="25%">
 <a href="https://bin4xin.github.io/about/">
-<img src="https://img.shields.io/badge/Research-D4A843?style=for-the-badge&logo=bookstack&logoColor=white" alt="Research"/>
+<img src="https://img.shields.io/badge/Research-D4A843?style=flat&logo=bookstack&logoColor=white" alt="Research"/>
 </a><br>
 <a href="https://bin4xin.github.io/about/"><sub>My Work</sub></a>
 </td>
 <td align="center" width="25%">
 <a href="https://github.com/Bin4xin/bin4xin.github.io/wiki">
-<img src="https://img.shields.io/badge/Wiki-663399?style=for-the-badge&logo=wikimediafoundation&logoColor=white" alt="Wiki"/>
+<img src="https://img.shields.io/badge/Wiki-663399?style=flat&logo=wikimediafoundation&logoColor=white" alt="Wiki"/>
 </a><br>
 <a href="https://github.com/Bin4xin/bin4xin.github.io/wiki"><sub>Knowledge Base</sub></a>
 </td>
 <td align="center" width="25%">
 <a href="https://bin4xin.github.io/changelog/">
-<img src="https://img.shields.io/badge/Changelog-C26A7B?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Changelog"/>
+<img src="https://img.shields.io/badge/Changelog-C26A7B?style=flat&logo=readthedocs&logoColor=white" alt="Changelog"/>
 </a><br>
 <a href="https://bin4xin.github.io/changelog/"><sub>History</sub></a>
 </td>
@@ -71,7 +71,7 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 
 ```text
   ┌────────────────────────────────────────────────┐
-  │  Sentinel Security Lab · 哨兵安全实验室        │
+  │             Sentinel Security Lab              │
   │  Focus    Java Deserialization · Web Pentest   │
   │            AI-CLI · Mini Program · Binary      │
   │  Method   Read → Break → Verify → Document     │
@@ -140,7 +140,7 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
   <img src="https://skillicons.dev/icons?i=java,py,go&theme=light" />
 </p>
 
-[![Repo](https://img.shields.io/badge/→_Repository-2C5F40?style=flat-square&logo=github&logoColor=white)](https://github.com/sentryCyberSec)
+[![Repo](https://img.shields.io/badge/→_Repository-2C5F40?style=flat&logo=github&logoColor=white)](https://github.com/sentryCyberSec)
 
 </td>
 <td width="50%">
@@ -153,7 +153,7 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
   <img src="https://skillicons.dev/icons?i=py,java,shell&theme=light" />
 </p>
 
-[![Repo](https://img.shields.io/badge/→_Repository-663399?style=flat-square&logo=github&logoColor=white)](https://github.com/Bin4xin/bigger-than-bigger)
+[![Repo](https://img.shields.io/badge/→_Repository-663399?style=flat&logo=github&logoColor=white)](https://github.com/Bin4xin/bigger-than-bigger)
 
 </td>
 </tr>
@@ -168,7 +168,7 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
   <img src="https://skillicons.dev/icons?i=java,bash,docker&theme=light" />
 </p>
 
-[![Repo](https://img.shields.io/badge/→_Repository-D4A843?style=flat-square&logo=github&logoColor=white)](https://github.com/Bin4xin/sweet-ysoserial)
+[![Repo](https://img.shields.io/badge/→_Repository-D4A843?style=flat&logo=github&logoColor=white)](https://github.com/Bin4xin/sweet-ysoserial)
 
 </td>
 <td width="50%">
@@ -181,7 +181,7 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
   <img src="https://skillicons.dev/icons?i=py,c&theme=light" />
 </p>
 
-[![Repo](https://img.shields.io/badge/→_Code-C26A7B?style=flat-square&logo=github&logoColor=white)](https://github.com/Bin4xin/bigger-than-bigger/tree/master/CoVV)
+[![Repo](https://img.shields.io/badge/→_Code-C26A7B?style=flat&logo=github&logoColor=white)](https://github.com/Bin4xin/bigger-than-bigger/tree/master/CoVV)
 
 </td>
 </tr>
@@ -196,7 +196,7 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
   <img src="https://skillicons.dev/icons?i=githubactions,py,react&theme=light" />
 </p>
 
-[![Site](https://img.shields.io/badge/→_Live_Site-2C5F40?style=flat-square&logo=ghost&logoColor=white)](https://bin4xin.github.io/sentinel-sec-lab/)
+[![Site](https://img.shields.io/badge/→_Live_Site-2C5F40?style=flat&logo=ghost&logoColor=white)](https://bin4xin.github.io/sentinel-sec-lab/)
 
 </td>
 <td width="50%">
@@ -209,7 +209,7 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
   <img src="https://skillicons.dev/icons?i=ruby,githubactions,md&theme=light" />
 </p>
 
-[![Site](https://img.shields.io/badge/→_Blog-663399?style=flat-square&logo=ghost&logoColor=white)](https://bin4xin.github.io/)
+[![Site](https://img.shields.io/badge/→_Blog-663399?style=flat&logo=ghost&logoColor=white)](https://bin4xin.github.io/)
 
 </td>
 </tr>
@@ -267,21 +267,21 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 <div align="center">
 
 <a href="https://github.com/Bin4xin">
-  <img src="https://github-stats-extended.vercel.app/api?username=Bin4xin&show_icons=true&hide_border=true&bg_color=F5F0E6&title_color=2C5F40&text_color=2D2B28&icon_color=663399&ring_color=C26A7B&include_all_commits=true&custom_title=Bin4xin%27s+Stats" width="49%" alt="stats"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Bin4xin&show_icons=true&hide_border=true&bg_color=F5F0E6&title_color=2C5F40&text_color=2D2B28&icon_color=663399&ring_color=C26A7B&include_all_commits=true&border_radius=16&custom_title=Bin4xin%27s+Stats" width="49%" alt="stats"/>
 </a>
 &nbsp;
 <a href="https://github.com/Bin4xin">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bin4xin&layout=compact&hide_border=true&bg_color=F5F0E6&title_color=2C5F40&text_color=2D2B28&langs_count=8&custom_title=Language+Profile" width="41%" alt="langs"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bin4xin&layout=compact&hide_border=true&bg_color=F5F0E6&title_color=2C5F40&text_color=2D2B28&langs_count=8&border_radius=16&custom_title=Language+Profile" width="41%" alt="langs"/>
 </a>
 
 <br><br>
 
 <a href="https://github.com/Bin4xin">
-  <img src="https://streak-stats.demolab.com/?user=Bin4xin&hide_border=true&background=F5F0E6&border=F5F0E6&stroke=F5F0E6&ring=C26A7B&fire=D4A843&currStreakNum=2C5F40&sideNums=2D2B28&currStreakLabel=2D2B28&sideLabels=2D2B28&dates=2D2B28&excludeDaysLabel=2D2B28" width="49%" alt="streak"/>
+  <img src="https://streak-stats.demolab.com/?user=Bin4xin&hide_border=true&background=F5F0E6&border=F5F0E6&stroke=F5F0E6&ring=C26A7B&fire=D4A843&currStreakNum=2C5F40&sideNums=2D2B28&currStreakLabel=2D2B28&sideLabels=2D2B28&dates=2D2B28&excludeDaysLabel=2D2B28&border_radius=16" width="49%" alt="streak"/>
 </a>
 &nbsp;
 <a href="https://github.com/Bin4xin/bigger-than-bigger">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Bin4xin&repo=bigger-than-bigger&theme=default&hide_border=true&bg_color=F5F0E6&title_color=2C5F40&text_color=2D2B28&icon_color=663399" width="49%" alt="pinned repo"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Bin4xin&repo=bigger-than-bigger&theme=default&hide_border=true&bg_color=F5F0E6&title_color=2C5F40&text_color=2D2B28&icon_color=663399&border_radius=16" width="49%" alt="pinned repo"/>
 </a>
 
 </div>
@@ -314,7 +314,7 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/📧_bin4xin\[@\]outlook.com-2C5F40?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:bin4xin\[@\]outlook.com)
+[![Email](https://img.shields.io/badge/📧_bin4xin\[@\]outlook.com-2C5F40?style=flat&logo=microsoft-outlook&logoColor=white)](mailto:bin4xin\[@\]outlook.com)
 
 </div>
 
@@ -324,7 +324,7 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 
 <div align="center">
 
-![sentrylab build](https://github.com/Bin4xin/bin4xin.github.io/workflows/sentrylab%20build%20sync%20and%20reload./badge.svg)
+![sentrylab build](https://img.shields.io/github/actions/workflow/status/Bin4xin/bin4xin.github.io/deploy.yml?style=flat&logo=githubactions&logoColor=white)
 
 <br>
 
