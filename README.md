@@ -52,7 +52,7 @@ I maintain **sentrylab** — a personal knowledge base powered by `Jekyll` + `Gi
 <a href="https://github.com/Bin4xin/bin4xin.github.io/wiki">
 <img src="https://img.shields.io/badge/Wiki-663399?style=flat&logo=wikimediafoundation&logoColor=white" alt="Wiki"/>
 </a><br>
-<a href="https://github.com/Bin4xin/bin4xin.github.io/wiki"><sub>Knowledge Base</sub></a>
+<a href="https://github.com/Bin4xin/bin4xin.github.io/wiki"><sub>Knowledge</sub></a>
 </td>
 <td align="center" width="25%">
 <a href="https://bin4xin.github.io/changelog/">
